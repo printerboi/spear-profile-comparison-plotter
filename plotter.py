@@ -26,7 +26,7 @@ def plot_both():
     # Customize layout
     fig.update_layout(
         title="Profile value per iteration",
-        xaxis_title="Iterations",
+        xaxis_title="Repetitions",
         yaxis_title="Energy in J",
         xaxis2_title="Iterations",
         yaxis2_title="Energy in J",
